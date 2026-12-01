@@ -1,3 +1,2 @@
 This is sample file
-This is incorrect commit for testing
-
+This wrong commit just for demo
